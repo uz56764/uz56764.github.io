@@ -155,7 +155,6 @@ export const profile = {
         'Before general-purpose coding agents were common, a main/sub-agent system on LangChain and LangGraph that combined tool calls, web search, and brainstorming-style reasoning to solve CTF challenges.',
     },
   ] satisfies Project[],
-  // An abbreviated name is spelled out at its first, most recent mention.
   awards: [
     {
       year: 2026,
@@ -166,7 +165,7 @@ export const profile = {
           prize: { amount: 40_000_000, currency: 'KRW' },
         },
         { place: '1st', event: 'Dreamhack Invitational 2026 Qualifier', international: true },
-        { place: '1st', event: 'CCE 2026 Qualifier, General Division' },
+        { place: '1st', event: 'Cyber Conflict Exercise (CCE) 2026 Qualifier, General Division' },
         {
           place: '2nd',
           event: 'AI Cyber Defense Contest (ACDC) 2026, General Division',
@@ -185,11 +184,15 @@ export const profile = {
           event: "Financial Institutes' Event on Security Threat Analysis (FIESTA) 2025",
           prize: { amount: 4_000_000, currency: 'KRW' },
         },
-        { place: '1st', event: 'CCE 2025 Qualifier, Public Sector' },
+        { place: '1st', event: 'Cyber Conflict Exercise (CCE) 2025 Qualifier, Public Sector' },
         { place: '1st', event: 'WhiteHat Contest 2025 Qualifier, Soldier Track' },
-        { place: '1st', event: 'ACDC 2025 Qualifier, Student Division' },
+        { place: '1st', event: 'AI Cyber Defense Contest (ACDC) 2025 Qualifier, Student Division' },
         { place: '1st', event: 'KoS CTF 2025' },
-        { place: '2nd', event: 'CCE 2025 Final, Public Sector', prize: { amount: 6_000_000, currency: 'KRW' } },
+        {
+          place: '2nd',
+          event: 'Cyber Conflict Exercise (CCE) 2025 Final, Public Sector',
+          prize: { amount: 6_000_000, currency: 'KRW' },
+        },
         { place: '2nd', event: 'WhiteHat Contest 2025 Final, Soldier Track', prize: { amount: 3_000_000, currency: 'KRW' } },
         {
           place: '3rd',
@@ -216,7 +219,7 @@ export const profile = {
         { place: '1st', event: 'WhiteHat Contest 2023 Junior Qualifier' },
         { place: '1st', event: 'WACON 2023 Junior Qualifier' },
         { place: '2nd', event: 'WACON 2023 Junior Final', prize: { amount: 3_000_000, currency: 'KRW' } },
-        { place: '2nd', event: 'CCE 2023 Final', prize: { amount: 2_000_000, currency: 'KRW' } },
+        { place: '2nd', event: 'Cyber Conflict Exercise (CCE) 2023 Final', prize: { amount: 2_000_000, currency: 'KRW' } },
         { place: '7th', event: 'DEF CON CTF 2023 Final', international: true },
       ],
     },
