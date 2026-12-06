@@ -66,7 +66,7 @@ const photo = Object.values(photos)[0]?.default;
       <ResearchList targets={profile.research} />
     </section>
 
-    <section class="about-section" aria-labelledby="experience">
+    <section class="about-section long" aria-labelledby="experience">
       <h2 class="about-heading" id="experience">Experience</h2>
       <Timeline entries={profile.experience} />
     </section>
@@ -524,9 +524,22 @@ const photo = Object.values(photos)[0]?.default;
       break-inside: avoid;
     }
 
-    /* Too long to keep on one page: it breaks between its groups instead. */
+    /* Free to continue on the next page, breaking only between its groups
+       or entries, so a full first page does not push it whole. Chromium
+       keeps a grid section in one piece, so here the label floats beside
+       the content instead. */
     .about-section.long {
+      display: flow-root;
       break-inside: auto;
+    }
+
+    .about-section.long > .about-heading {
+      float: left;
+      width: 112px;
+    }
+
+    .about-section.long > :global(:not(.about-heading)) {
+      margin-left: 132px;
     }
 
     .about-heading {

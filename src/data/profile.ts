@@ -87,6 +87,7 @@ export const profile = {
       findings: [
         { title: 'Full Chain Exploit #1', reward: 250_000, highlight: true },
         { title: 'Full Chain Exploit #2', highlight: true },
+        { title: 'MiraclePtr Bypass', links: ['https://issues.chromium.org/issues/577445653'], highlight: true },
         {
           title: 'Browser Sandbox Escape',
           links: [
@@ -161,6 +162,11 @@ export const profile = {
         { place: '1st', event: 'CCE 2026 Final, Overall', prize: { amount: 40_000_000, currency: 'KRW' } },
         { place: '1st', event: 'Dreamhack Invitational 2026 Qualifier', international: true },
         { place: '1st', event: 'CCE 2026 Qualifier, General Division' },
+        {
+          place: '2nd',
+          event: 'ACDC 2026, AI Cyber Defense Contest General Division',
+          prize: { amount: 20_000_000, currency: 'KRW' },
+        },
         { place: '3rd', event: 'Codegate CTF 2026', prize: { amount: 5_000_000, currency: 'KRW' } },
         { place: 'Finalist', event: 'DEF CON CTF 2026', international: true },
       ],
