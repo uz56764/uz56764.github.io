@@ -155,16 +155,21 @@ export const profile = {
         'Before general-purpose coding agents were common, a main/sub-agent system on LangChain and LangGraph that combined tool calls, web search, and brainstorming-style reasoning to solve CTF challenges.',
     },
   ] satisfies Project[],
+  // An abbreviated name is spelled out at its first, most recent mention.
   awards: [
     {
       year: 2026,
       entries: [
-        { place: '1st', event: 'CCE 2026 Final, Overall', prize: { amount: 40_000_000, currency: 'KRW' } },
+        {
+          place: '1st',
+          event: 'Cyber Conflict Exercise (CCE) 2026 Final, Overall',
+          prize: { amount: 40_000_000, currency: 'KRW' },
+        },
         { place: '1st', event: 'Dreamhack Invitational 2026 Qualifier', international: true },
         { place: '1st', event: 'CCE 2026 Qualifier, General Division' },
         {
           place: '2nd',
-          event: 'ACDC 2026, AI Cyber Defense Contest General Division',
+          event: 'AI Cyber Defense Contest (ACDC) 2026, General Division',
           prize: { amount: 20_000_000, currency: 'KRW' },
         },
         { place: '3rd', event: 'Codegate CTF 2026', prize: { amount: 5_000_000, currency: 'KRW' } },
@@ -175,7 +180,11 @@ export const profile = {
       year: 2025,
       entries: [
         { place: '1st', event: 'CyKor CTF 2025', international: true, prize: { amount: 3_000, currency: 'USD' } },
-        { place: '1st', event: 'FIESTA 2025 Financial Security Threat Analysis', prize: { amount: 4_000_000, currency: 'KRW' } },
+        {
+          place: '1st',
+          event: "Financial Institutes' Event on Security Threat Analysis (FIESTA) 2025",
+          prize: { amount: 4_000_000, currency: 'KRW' },
+        },
         { place: '1st', event: 'CCE 2025 Qualifier, Public Sector' },
         { place: '1st', event: 'WhiteHat Contest 2025 Qualifier, Soldier Track' },
         { place: '1st', event: 'ACDC 2025 Qualifier, Student Division' },
