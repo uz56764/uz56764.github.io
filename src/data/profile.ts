@@ -12,9 +12,8 @@ export interface TimelineEntry {
 /** A bounty in USD, or null while the amount is not set (shown as $-). */
 export type Reward = number | null;
 
-/** A public tracker entry or write-up, with the CVE it was assigned when
-    there is one. A link that is not an issue shows its label, or else its host. */
-export type TrackerLink = string | { href: string; cve?: string; label?: string };
+/** A public tracker entry, with the CVE it was assigned when there is one. */
+export type TrackerLink = string | { href: string; cve: string };
 
 export interface Finding {
   title: string;
@@ -26,6 +25,8 @@ export interface Finding {
   links?: TrackerLink[];
   /** How it was submitted, e.g. 'kvmCTF Full VM Escape'. Shown after the links. */
   program?: string;
+  /** Public write-up or PoC for the submission; links the program name. */
+  programLink?: string;
   reward?: Reward;
   /** Headline result: marked and set larger. */
   highlight?: boolean;
@@ -117,13 +118,8 @@ export const profile = {
         {
           title: 'Guest to Host Panic',
           program: 'kvmCTF Host Panic',
+          programLink: 'https://github.com/google/security-research/tree/master/pocs/linux/kvmctf/CVE-2026-98164',
           cves: ['CVE-2026-98164'],
-          links: [
-            {
-              href: 'https://github.com/google/security-research/tree/master/pocs/linux/kvmctf/CVE-2026-98164',
-              label: 'PoC',
-            },
-          ],
           reward: 20_000,
         },
       ],
